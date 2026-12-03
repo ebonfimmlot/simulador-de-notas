@@ -48,7 +48,7 @@ Em **Regras e plano**, edite os pesos e critérios no editor JSON e confirme a n
 
 ## Configurar Canvas e IA
 
-1. Entre no endereço institucional do Canvas. Em **Conta → Configurações**, procure a seção de integrações ou tokens de acesso aprovados e gere um token pessoal, se essa opção estiver disponível na sua conta. Anote a data de expiração exibida pelo Canvas.
+1. Confirme com a PUCPR qual método de acesso à API é aprovado para este uso. Se a instituição autorizar um token para o teste local, abra **Conta → Configurações → Integrações aprovadas** no Canvas para conferir o status e a validade. A Instructure orienta que aplicações usem métodos de autenticação aprovados. Se a PUCPR exigir OAuth, a integração precisará de autorização e configuração institucional. [Guia da Instructure](https://community.instructure.com/en/kb/articles/662901-how-do-i-manage-api-access-tokens-in-my-user-account)
 2. Na aplicação local, abra **Configurações**, informe o endereço HTTPS base da instituição e o token. Salve e use **Testar conexão**. Clique em **Sincronizar Canvas** para importar as disciplinas ativas.
 3. Para a interpretação de planos, crie uma chave no portal do provedor escolhido e use o identificador de um modelo habilitado na sua conta com saída JSON. Em **Inteligência artificial**, selecione Gemini ou OpenAI, preencha modelo e chave, salve e teste. O teste de IA faz uma chamada ao provedor.
 4. Abra a disciplina e escolha um plano ou comunicado em **Regras e plano**, ou selecione um PDF local. Faça a análise, confira a evidência e os vínculos das avaliações e confirme a regra. O painel de comunicados coloca a versão anterior ao lado da sugestão. A sincronização e a análise deixam as versões confirmadas intactas até a confirmação.
